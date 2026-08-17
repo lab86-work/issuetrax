@@ -148,7 +148,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.5.4")
 
     // Activity & Lifecycle
-    implementation("androidx.activity:activity-compose:1.8.0")
+    implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.7.0")
@@ -178,7 +178,7 @@ dependencies {
     implementation("androidx.security:security-crypto:1.1.0")
 
     // Custom Tabs (for OAuth)
-    implementation("androidx.browser:browser:1.6.0")
+    implementation("androidx.browser:browser:1.10.0")
 
     // Material Components (needed for Theme.MaterialComponents parent and material attributes)
     implementation("com.google.android.material:material:1.13.0")
